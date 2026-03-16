@@ -1,81 +1,64 @@
 /*
- * SERVICES SECTION — Modernismo Técnico Brasileiro
- * Light cream background, card grid with hover lift
- * Green accent colors, Sora headings
+ * TESTIMONIALS SECTION — Modernismo Técnico Brasileiro
+ * Light cream background, card carousel layout
+ * Star ratings, client photos (initials avatars)
  */
 
 import { useEffect, useRef, useState } from "react";
-import {
-  HardHat,
-  Home,
-  FileText,
-  Ruler,
-  Key,
-  TrendingUp,
-  Wrench,
-  MapPin,
-} from "lucide-react";
+import { Star, Quote } from "lucide-react";
 
-const services = [
+const testimonials = [
   {
-    icon: HardHat,
-    title: "Construção Residencial",
-    desc: "Casas e sobrados construídos do zero com materiais de primeira linha, seguindo normas técnicas e cronograma rigoroso.",
+    name: "Carlos Eduardo Silva",
+    role: "Comprador — Casa de Alto Padrão",
+    initials: "CS",
     color: "oklch(0.32 0.09 152)",
-    bg: "oklch(0.94 0.02 152)",
+    rating: 5,
+    text: "Encontrei a casa dos meus sonhos com a ajuda do corretor. Profissional muito atencioso que entendeu perfeitamente o que eu procurava. Toda a negociação foi tranquila e segura. Recomendo!",
   },
   {
-    icon: Home,
-    title: "Venda de Imóveis",
-    desc: "Amplo portfólio de casas, apartamentos e terrenos. Encontramos o imóvel ideal para o seu perfil e orçamento.",
+    name: "Ana Paula Ferreira",
+    role: "Compradora — Apartamento em Condomínio",
+    initials: "AF",
     color: "oklch(0.52 0.13 38)",
-    bg: "oklch(0.96 0.03 38)",
+    rating: 5,
+    text: "O corretor me ajudou a encontrar o apartamento perfeito dentro do meu orçamento. Toda a parte burocrática foi resolvida com muita agilidade e segurança. Profissional extremamente competente e atencioso.",
   },
   {
-    icon: FileText,
-    title: "Assessoria Jurídica",
-    desc: "Suporte completo em documentação, contratos e processos de financiamento imobiliário com segurança jurídica.",
+    name: "Roberto Mendes",
+    role: "Investidor — Compra de Imóvel para Locação",
+    initials: "RM",
+    color: "oklch(0.42 0.11 200)",
+    rating: 5,
+    text: "Comprei um imóvel para investimento através do corretor e o retorno foi excelente. Todo o processo foi conduzido com profissionalismo e transparência. Uma empresa que realmente entende do mercado imobiliário.",
+  },
+  {
+    name: "Mariana Costa",
+    role: "Vendedora — Casa de Família",
+    initials: "MC",
     color: "oklch(0.32 0.09 152)",
-    bg: "oklch(0.94 0.02 152)",
+    rating: 5,
+    text: "Precisava vender minha casa rapidamente e o corretor conseguiu fechar o negócio em menos de 30 dias, pelo preço justo. Toda a documentação foi cuidada sem nenhum problema. Excelente serviço!",
   },
   {
-    icon: Ruler,
-    title: "Projetos Arquitetônicos",
-    desc: "Desenvolvimento de projetos personalizados que unem funcionalidade, estética e eficiência construtiva.",
+    name: "Paulo Henrique Alves",
+    role: "Comprador — Apartamento Reformado",
+    initials: "PA",
     color: "oklch(0.52 0.13 38)",
-    bg: "oklch(0.96 0.03 38)",
+    rating: 5,
+    text: "Comprei um apartamento reformado e fiquei impressionado com a qualidade e a organização de tudo. O corretor foi pontual, cuidadoso e entregou tudo conforme o combinado. Profissional de excelente padrão!",
   },
   {
-    icon: Key,
-    title: "Locação de Imóveis",
-    desc: "Gestão completa de locação: divulgação, seleção de inquilinos, contratos e administração do imóvel.",
-    color: "oklch(0.32 0.09 152)",
-    bg: "oklch(0.94 0.02 152)",
-  },
-  {
-    icon: TrendingUp,
-    title: "Avaliação Imobiliária",
-    desc: "Laudos técnicos de avaliação para compra, venda, inventário ou financiamento com embasamento de mercado.",
-    color: "oklch(0.52 0.13 38)",
-    bg: "oklch(0.96 0.03 38)",
-  },
-  {
-    icon: Wrench,
-    title: "Reformas e Acabamentos",
-    desc: "Reformas completas ou parciais com equipe especializada. Transformamos espaços com qualidade e agilidade.",
-    color: "oklch(0.32 0.09 152)",
-    bg: "oklch(0.94 0.02 152)",
-  },
-  {
-    icon: MapPin,
-    title: "Loteamentos",
-    desc: "Terrenos em loteamentos planejados com infraestrutura completa, localização privilegiada e documentação regularizada.",
-    color: "oklch(0.52 0.13 38)",
-    bg: "oklch(0.96 0.03 38)",
+    name: "Fernanda Lima",
+    role: "Locadora — Imóvel Comercial",
+    initials: "FL",
+    color: "oklch(0.42 0.11 200)",
+    rating: 5,
+    text: "Aluguei um espaço comercial através do corretor e todo o processo foi muito tranquilo. Contrato claro, atendimento rápido e suporte sempre que precisei. Parceria de longo prazo com certeza.",
   },
 ];
 
-export default function ServicesSection() {
+export default function TestimonialsSection() {
   const [visible, setVisible] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
 
@@ -89,7 +72,7 @@ export default function ServicesSection() {
   }, []);
 
   return (
-    <section id="servicos" ref={ref} className="py-24 lg:py-32 bg-[oklch(0.985_0.004_90)]">
+    <section ref={ref} className="py-24 lg:py-32 bg-[oklch(0.985_0.004_90)]">
       <div className="container">
         {/* Header */}
         <div
@@ -97,55 +80,66 @@ export default function ServicesSection() {
             visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
           }`}
         >
-          <div className="inline-flex items-center gap-2 bg-[oklch(0.32_0.09_152)]/10 border border-[oklch(0.32_0.09_152)]/20 rounded-full px-4 py-1.5 mb-5">
-            <span className="font-inter text-xs font-medium text-[oklch(0.32_0.09_152)] tracking-widest uppercase">
-              O Que Fazemos
+          <div className="inline-flex items-center gap-2 bg-[oklch(0.52_0.13_38)]/20 border border-[oklch(0.52_0.13_38)]/30 rounded-full px-4 py-1.5 mb-5">
+            <span className="font-inter text-xs font-medium text-[oklch(0.75_0.1_38)] tracking-widest uppercase">
+              Depoimentos
             </span>
           </div>
-          <h2 className="font-sora font-extrabold text-[oklch(0.18_0.04_152)] text-3xl lg:text-4xl leading-tight mb-4">
-            Soluções Completas em
-            <span className="text-[oklch(0.52_0.13_38)]"> Construção e Imóveis</span>
+          <h2 className="font-sora font-extrabold text-[oklch(0.12_0.04_152)] text-3xl lg:text-4xl leading-tight mb-4">
+            O Que Nossos Clientes Dizem
           </h2>
-          <p className="font-inter text-[oklch(0.45_0.02_152)] text-base leading-relaxed">
-            Do projeto à entrega, oferecemos todos os serviços que você precisa para
-            construir, comprar, vender ou alugar com segurança e tranquilidade.
+          <p className="font-inter text-[oklch(0.4_0.02_152)] text-lg">
+            Histórias reais de clientes satisfeitos que encontraram seu imóvel ideal conosco.
           </p>
         </div>
 
-        {/* Services Grid */}
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
-          {services.map((service, i) => (
+        {/* Testimonials Grid */}
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          {testimonials.map((testimonial, i) => (
             <div
               key={i}
-              className={`group bg-white rounded-2xl p-6 border border-[oklch(0.88_0.01_152)] shadow-sm card-hover transition-all duration-500 ${
+              className={`bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-all duration-500 ${
                 visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
               }`}
-              style={{ transitionDelay: `${i * 60}ms` }}
+              style={{ transitionDelay: `${i * 100}ms` }}
             >
-              {/* Icon */}
-              <div
-                className="w-12 h-12 rounded-xl flex items-center justify-center mb-4 transition-transform duration-300 group-hover:scale-110"
-                style={{ backgroundColor: service.bg }}
-              >
-                <service.icon
-                  className="w-6 h-6"
-                  style={{ color: service.color }}
-                />
+              {/* Star Rating */}
+              <div className="flex gap-1 mb-4">
+                {Array.from({ length: testimonial.rating }).map((_, j) => (
+                  <Star
+                    key={j}
+                    className="w-4 h-4 fill-[oklch(0.75_0.1_38)] text-[oklch(0.75_0.1_38)]"
+                  />
+                ))}
               </div>
 
-              {/* Content */}
-              <h3 className="font-sora font-bold text-[oklch(0.18_0.04_152)] text-base mb-2 leading-snug">
-                {service.title}
-              </h3>
-              <p className="font-inter text-[oklch(0.52_0.02_152)] text-sm leading-relaxed">
-                {service.desc}
+              {/* Quote Icon */}
+              <Quote className="w-6 h-6 text-[oklch(0.52_0.13_38)]/30 mb-3" />
+
+              {/* Text */}
+              <p className="font-inter text-[oklch(0.4_0.02_152)] text-sm leading-relaxed mb-6">
+                "{testimonial.text}"
               </p>
 
-              {/* Hover indicator */}
-              <div
-                className="mt-4 h-0.5 w-0 group-hover:w-full transition-all duration-300 rounded-full"
-                style={{ backgroundColor: service.color }}
-              />
+              {/* Client Info */}
+              <div className="flex items-center gap-3">
+                <div
+                  className="w-10 h-10 rounded-full flex items-center justify-center flex-shrink-0"
+                  style={{ backgroundColor: testimonial.color }}
+                >
+                  <span className="font-sora font-bold text-white text-xs">
+                    {testimonial.initials}
+                  </span>
+                </div>
+                <div>
+                  <div className="font-sora font-semibold text-[oklch(0.12_0.04_152)] text-sm">
+                    {testimonial.name}
+                  </div>
+                  <div className="font-inter text-[oklch(0.4_0.02_152)] text-xs">
+                    {testimonial.role}
+                  </div>
+                </div>
+              </div>
             </div>
           ))}
         </div>
