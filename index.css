@@ -1,68 +1,69 @@
 /*
- * PROPERTIES SECTION — Modernismo Técnico Brasileiro
- * Dark green background with property cards
- * Filter tabs, price badges, card hover effects
+ * CONTACT SECTION — Modernismo Técnico Brasileiro
+ * Dark green background, contact form + info cards
+ * WhatsApp CTA prominent, form with validation feedback
  */
 
 import { useEffect, useRef, useState } from "react";
 import { Button } from "@/components/ui/button";
-import { Badge } from "@/components/ui/badge";
-import { MapPin, Bed, Bath, Maximize2, Tag, ArrowRight, Phone } from "lucide-react";
+import { Input } from "@/components/ui/input";
+import { Textarea } from "@/components/ui/textarea";
+import {
+  Phone,
+  Mail,
+  MapPin,
+  MessageCircle,
+  Clock,
+  Send,
+  CheckCircle2,
+} from "lucide-react";
 
-const CASA_IMAGE = "https://d2xsxph8kpxj0f.cloudfront.net/310519663442058302/WkPfvn3xHnVckhFLYshR54/imovel-casa-luxo-fHqrtRhEq7gvWDeUNaS4gw.webp";
-const APT_IMAGE = "https://d2xsxph8kpxj0f.cloudfront.net/310519663442058302/WkPfvn3xHnVckhFLYshR54/imovel-apartamento-jYysVWFgrtzUJbttqMdVTf.webp";
-const TERRENO_IMAGE = "https://d2xsxph8kpxj0f.cloudfront.net/310519663442058302/WkPfvn3xHnVckhFLYshR54/imovel-terreno-4BcsVXkysbb2jdfnWZLf6H.webp";
-
-const properties = [
+const contactInfo = [
   {
-    id: 1,
-    type: "Casa",
-    tag: "Destaque",
-    tagColor: "oklch(0.52 0.13 38)",
-    title: "Casa Triplex com Fino Acabamento",
-    location: "Zumbi dos Palmares — Vila Velha, ES",
-    price: "R$ 250.000",
-    area: "320 m²",
-    beds: 3,
-    baths: 2,
-    image: CASA_IMAGE,
-    status: "À Venda",
+    icon: Phone,
+    title: "Telefone / WhatsApp",
+    value: "(27) 99944-6342",
+    sub: "Seg a Sáb, 8h às 18h",
+    href: "tel:+552799944634",
   },
   {
-    id: 2,
-    type: "Terreno",
-    tag: "Oportunidade",
-    tagColor: "oklch(0.32 0.09 152)",
-    title: "Dois Lotes Escriturados com Vista para o Mar",
-    location: "Praia — Serra, ES",
-    price: "R$ 960.000",
-    area: "450 m² cada",
-    beds: 0,
-    baths: 0,
-    image: TERRENO_IMAGE,
-    status: "À Venda",
+    icon: Mail,
+    title: "E-mail",
+    value: "Universobrokerltda@gmail.com",
+    sub: "Respondemos em até 24h",
+    href: "mailto:Universobrokerltda@gmail.com",
   },
   {
-    id: 3,
-    type: "Casa",
-    tag: "Novo",
-    tagColor: "oklch(0.45 0.15 270)",
-    title: "Casa Rústica com Piscina e Área Gourmet",
-    location: "Praia — Serra, ES",
-    price: "R$ 529.000",
-    area: "200 m²",
-    beds: 2,
-    baths: 1,
-    image: CASA_IMAGE,
-    status: "À Venda",
+    icon: MapPin,
+    title: "Endereço",
+    value: "Rua São Francisco, 31 — Centro",
+    sub: "Vitória, ES — CEP 29015-200",
+    href: "#",
+  },
+  {
+    icon: Clock,
+    title: "Horário de Atendimento",
+    value: "Segunda a Sexta: 8h — 18h",
+    sub: "Sábado: 8h — 13h",
+    href: "#",
   },
 ];
 
-const filters = ["Todos", "Casa", "Apartamento", "Terreno"];
+const interests = [
+  "Comprar Imóvel",
+  "Vender Imóvel",
+  "Construção",
+  "Reforma",
+  "Locação",
+  "Avaliação",
+];
 
-export default function PropertiesSection() {
+export default function ContactSection() {
   const [visible, setVisible] = useState(false);
-  const [activeFilter, setActiveFilter] = useState("Todos");
+  const [submitted, setSubmitted] = useState(false);
+  const [loading, setLoading] = useState(false);
+  const [selectedInterest, setSelectedInterest] = useState("");
+  const [form, setForm] = useState({ name: "", phone: "", email: "", message: "" });
   const ref = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -74,17 +75,21 @@ export default function PropertiesSection() {
     return () => observer.disconnect();
   }, []);
 
-  const filtered = activeFilter === "Todos"
-    ? properties
-    : properties.filter((p) => p.type === activeFilter);
-
-  const handleContact = () => {
-    const el = document.querySelector("#contato");
-    if (el) el.scrollIntoView({ behavior: "smooth" });
+  const handleSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    setLoading(true);
+    setTimeout(() => {
+      setLoading(false);
+      setSubmitted(true);
+    }, 1500);
   };
 
+  const whatsappMessage = encodeURIComponent(
+    `Olá! Tenho interesse em ${selectedInterest || "imóveis/construção"}. Poderia me dar mais informações?`
+  );
+
   return (
-    <section id="imoveis" ref={ref} className="relative bg-[oklch(0.18_0.04_152)] py-24 lg:py-32">
+    <section id="contato" ref={ref} className="relative bg-[oklch(0.18_0.04_152)] py-24 lg:py-32">
       {/* Top diagonal */}
       <div className="absolute top-0 left-0 right-0 h-16 bg-[oklch(0.985_0.004_90)]"
         style={{ clipPath: "polygon(0 0, 100% 0, 100% 100%, 0 0)" }} />
@@ -92,151 +97,200 @@ export default function PropertiesSection() {
       <div className="container relative">
         {/* Header */}
         <div
-          className={`flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12 transition-all duration-700 ${
+          className={`text-center max-w-2xl mx-auto mb-16 transition-all duration-700 ${
             visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
           }`}
         >
-          <div>
-            <div className="inline-flex items-center gap-2 bg-[oklch(0.52_0.13_38)]/20 border border-[oklch(0.52_0.13_38)]/30 rounded-full px-4 py-1.5 mb-5">
-              <Tag className="w-3.5 h-3.5 text-[oklch(0.75_0.1_38)]" />
-              <span className="font-inter text-xs font-medium text-[oklch(0.75_0.1_38)] tracking-widest uppercase">
-                Imóveis Disponíveis
-              </span>
-            </div>
-            <h2 className="font-sora font-extrabold text-white text-3xl lg:text-4xl leading-tight">
-              Encontre o Imóvel
-              <span className="text-[oklch(0.75_0.1_38)]"> Perfeito para Você</span>
-            </h2>
+          <div className="inline-flex items-center gap-2 bg-[oklch(0.52_0.13_38)]/20 border border-[oklch(0.52_0.13_38)]/30 rounded-full px-4 py-1.5 mb-5">
+            <MessageCircle className="w-3.5 h-3.5 text-[oklch(0.75_0.1_38)]" />
+            <span className="font-inter text-xs font-medium text-[oklch(0.75_0.1_38)] tracking-widest uppercase">
+              Entre em Contato
+            </span>
           </div>
-
-          {/* Filters */}
-          <div className="flex gap-2 flex-wrap">
-            {filters.map((f) => (
-              <button
-                key={f}
-                onClick={() => setActiveFilter(f)}
-                className={`font-inter text-sm font-medium px-4 py-2 rounded-full border transition-all duration-200 ${
-                  activeFilter === f
-                    ? "bg-[oklch(0.52_0.13_38)] border-[oklch(0.52_0.13_38)] text-white"
-                    : "bg-transparent border-white/20 text-white/60 hover:border-white/40 hover:text-white/80"
-                }`}
-              >
-                {f}
-              </button>
-            ))}
-          </div>
+          <h2 className="font-sora font-extrabold text-white text-3xl lg:text-4xl leading-tight mb-4">
+            Vamos Conversar Sobre
+            <span className="text-[oklch(0.75_0.1_38)]"> Seu Projeto</span>
+          </h2>
+          <p className="font-inter text-white/60 text-base leading-relaxed">
+            Preencha o formulário ou entre em contato diretamente pelo WhatsApp.
+            Respondemos rapidamente e sem compromisso.
+          </p>
         </div>
 
-        {/* Properties Grid */}
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {filtered.map((property, i) => (
-            <div
-              key={property.id}
-              className={`group bg-[oklch(0.22_0.05_152)] rounded-2xl overflow-hidden border border-white/10 card-hover transition-all duration-500 ${
-                visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
-              }`}
-              style={{ transitionDelay: `${200 + i * 100}ms` }}
-            >
-              {/* Image */}
-              <div className="relative h-52 overflow-hidden">
-                <img
-                  src={property.image}
-                  alt={property.title}
-                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-[oklch(0.12_0.04_152)]/60 to-transparent" />
-
-                {/* Badges */}
-                <div className="absolute top-3 left-3 flex gap-2">
-                  <span
-                    className="font-inter text-xs font-semibold text-white px-2.5 py-1 rounded-full"
-                    style={{ backgroundColor: property.tagColor }}
-                  >
-                    {property.tag}
-                  </span>
+        <div className="grid lg:grid-cols-5 gap-10">
+          {/* Contact Info */}
+          <div
+            className={`lg:col-span-2 space-y-4 transition-all duration-700 delay-100 ${
+              visible ? "opacity-100 translate-x-0" : "opacity-0 -translate-x-8"
+            }`}
+          >
+            {contactInfo.map((info, i) => (
+              <a
+                key={i}
+                href={info.href}
+                className="flex items-start gap-4 bg-white/5 border border-white/10 rounded-xl p-4 hover:bg-white/10 transition-colors group"
+              >
+                <div className="w-10 h-10 bg-[oklch(0.52_0.13_38)]/20 rounded-lg flex items-center justify-center flex-shrink-0 group-hover:bg-[oklch(0.52_0.13_38)]/30 transition-colors">
+                  <info.icon className="w-5 h-5 text-[oklch(0.75_0.1_38)]" />
                 </div>
-                <div className="absolute top-3 right-3">
-                  <span className="font-inter text-xs font-medium text-white/90 bg-black/40 backdrop-blur-sm px-2.5 py-1 rounded-full">
-                    {property.status}
-                  </span>
-                </div>
-
-                {/* Price */}
-                <div className="absolute bottom-3 left-3">
-                  <span className="font-sora font-bold text-white text-lg leading-none">
-                    {property.price}
-                  </span>
-                </div>
-              </div>
-
-              {/* Content */}
-              <div className="p-5">
-                <div className="flex items-center gap-1.5 mb-2">
-                  <MapPin className="w-3.5 h-3.5 text-[oklch(0.65_0.1_38)]" />
-                  <span className="font-inter text-xs text-white/50">{property.location}</span>
-                </div>
-
-                <h3 className="font-sora font-bold text-white text-base leading-snug mb-4">
-                  {property.title}
-                </h3>
-
-                {/* Specs */}
-                <div className="flex items-center gap-4 mb-5 pb-4 border-b border-white/10">
-                  <div className="flex items-center gap-1.5 text-white/60">
-                    <Maximize2 className="w-4 h-4" />
-                    <span className="font-inter text-xs">{property.area}</span>
+                <div>
+                  <div className="font-inter text-white/50 text-xs uppercase tracking-wide mb-0.5">
+                    {info.title}
                   </div>
-                  {property.beds > 0 && (
-                    <div className="flex items-center gap-1.5 text-white/60">
-                      <Bed className="w-4 h-4" />
-                      <span className="font-inter text-xs">{property.beds} quartos</span>
-                    </div>
-                  )}
-                  {property.baths > 0 && (
-                    <div className="flex items-center gap-1.5 text-white/60">
-                      <Bath className="w-4 h-4" />
-                      <span className="font-inter text-xs">{property.baths} banheiros</span>
-                    </div>
-                  )}
+                  <div className="font-sora font-semibold text-white text-sm">
+                    {info.value}
+                  </div>
+                  <div className="font-inter text-white/40 text-xs mt-0.5">
+                    {info.sub}
+                  </div>
                 </div>
+              </a>
+            ))}
 
-                {/* CTA */}
+            {/* WhatsApp CTA */}
+            <a
+              href={`https://wa.me/552799944634?text=${whatsappMessage}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center justify-center gap-3 bg-[#25D366] hover:bg-[#1ebe5d] text-white font-sora font-bold text-base rounded-xl p-4 transition-all duration-200 hover:scale-105 shadow-lg shadow-[#25D366]/20 mt-6"
+            >
+              <MessageCircle className="w-5 h-5" />
+              Chamar no WhatsApp
+            </a>
+          </div>
+
+          {/* Contact Form */}
+          <div
+            className={`lg:col-span-3 transition-all duration-700 delay-200 ${
+              visible ? "opacity-100 translate-x-0" : "opacity-0 translate-x-8"
+            }`}
+          >
+            {submitted ? (
+              <div className="bg-white/5 border border-white/10 rounded-2xl p-10 text-center h-full flex flex-col items-center justify-center">
+                <div className="w-16 h-16 bg-[oklch(0.32_0.09_152)]/30 rounded-full flex items-center justify-center mb-4">
+                  <CheckCircle2 className="w-8 h-8 text-[oklch(0.65_0.12_152)]" />
+                </div>
+                <h3 className="font-sora font-bold text-white text-xl mb-2">
+                  Mensagem Enviada!
+                </h3>
+                <p className="font-inter text-white/60 text-sm max-w-xs">
+                  Obrigado pelo contato. Retornaremos em breve com as melhores opções para você.
+                </p>
                 <Button
-                  onClick={handleContact}
-                  className="w-full bg-[oklch(0.52_0.13_38)] hover:bg-[oklch(0.47_0.13_38)] text-white font-sora font-semibold text-sm rounded-xl flex items-center justify-center gap-2 transition-all duration-200"
+                  onClick={() => { setSubmitted(false); setForm({ name: "", phone: "", email: "", message: "" }); }}
+                  className="mt-6 bg-[oklch(0.52_0.13_38)] hover:bg-[oklch(0.47_0.13_38)] text-white font-sora font-semibold rounded-xl"
                 >
-                  <Phone className="w-4 h-4" />
-                  Tenho Interesse
-                  <ArrowRight className="w-4 h-4" />
+                  Enviar Nova Mensagem
                 </Button>
               </div>
-            </div>
-          ))}
-        </div>
+            ) : (
+              <form
+                onSubmit={handleSubmit}
+                className="bg-white/5 border border-white/10 rounded-2xl p-8 space-y-5"
+              >
+                <h3 className="font-sora font-bold text-white text-lg mb-6">
+                  Envie sua Mensagem
+                </h3>
 
-        {/* View More */}
-        <div
-          className={`text-center mt-12 transition-all duration-700 delay-500 ${
-            visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
-          }`}
-        >
-          <p className="font-inter text-white/50 text-sm mb-4">
-            Temos muito mais imóveis disponíveis. Entre em contato para ver o portfólio completo.
-          </p>
-          <Button
-            onClick={handleContact}
-            variant="outline"
-            className="bg-transparent border-white/20 hover:bg-white/10 text-white font-sora font-semibold px-8 py-5 rounded-xl"
-          >
-            Ver Todos os Imóveis
-            <ArrowRight className="w-4 h-4 ml-2" />
-          </Button>
+                {/* Interest Tags */}
+                <div>
+                  <label className="font-inter text-white/50 text-xs uppercase tracking-wide mb-3 block">
+                    Qual é o seu interesse?
+                  </label>
+                  <div className="flex flex-wrap gap-2">
+                    {interests.map((interest) => (
+                      <button
+                        key={interest}
+                        type="button"
+                        onClick={() => setSelectedInterest(interest)}
+                        className={`font-inter text-xs font-medium px-3 py-1.5 rounded-full border transition-all duration-200 ${
+                          selectedInterest === interest
+                            ? "bg-[oklch(0.52_0.13_38)] border-[oklch(0.52_0.13_38)] text-white"
+                            : "bg-transparent border-white/20 text-white/60 hover:border-white/40 hover:text-white/80"
+                        }`}
+                      >
+                        {interest}
+                      </button>
+                    ))}
+                  </div>
+                </div>
+
+                <div className="grid sm:grid-cols-2 gap-4">
+                  <div>
+                    <label className="font-inter text-white/50 text-xs uppercase tracking-wide mb-2 block">
+                      Nome Completo *
+                    </label>
+                    <Input
+                      required
+                      value={form.name}
+                      onChange={(e) => setForm({ ...form, name: e.target.value })}
+                      placeholder="Seu nome"
+                      className="bg-white/10 border-white/20 text-white placeholder:text-white/30 focus:border-[oklch(0.52_0.13_38)] rounded-xl"
+                    />
+                  </div>
+                  <div>
+                    <label className="font-inter text-white/50 text-xs uppercase tracking-wide mb-2 block">
+                      Telefone / WhatsApp *
+                    </label>
+                    <Input
+                      required
+                      value={form.phone}
+                      onChange={(e) => setForm({ ...form, phone: e.target.value })}
+                      placeholder="(11) 99999-9999"
+                      className="bg-white/10 border-white/20 text-white placeholder:text-white/30 focus:border-[oklch(0.52_0.13_38)] rounded-xl"
+                    />
+                  </div>
+                </div>
+
+                <div>
+                  <label className="font-inter text-white/50 text-xs uppercase tracking-wide mb-2 block">
+                    E-mail
+                  </label>
+                  <Input
+                    type="email"
+                    value={form.email}
+                    onChange={(e) => setForm({ ...form, email: e.target.value })}
+                    placeholder="seu@email.com.br"
+                    className="bg-white/10 border-white/20 text-white placeholder:text-white/30 focus:border-[oklch(0.52_0.13_38)] rounded-xl"
+                  />
+                </div>
+
+                <div>
+                  <label className="font-inter text-white/50 text-xs uppercase tracking-wide mb-2 block">
+                    Mensagem *
+                  </label>
+                  <Textarea
+                    required
+                    value={form.message}
+                    onChange={(e) => setForm({ ...form, message: e.target.value })}
+                    placeholder="Descreva o que você precisa..."
+                    rows={4}
+                    className="bg-white/10 border-white/20 text-white placeholder:text-white/30 focus:border-[oklch(0.52_0.13_38)] rounded-xl resize-none"
+                  />
+                </div>
+
+                <Button
+                  type="submit"
+                  disabled={loading}
+                  className="w-full bg-[oklch(0.52_0.13_38)] hover:bg-[oklch(0.47_0.13_38)] text-white font-sora font-bold text-base py-6 rounded-xl transition-all duration-200 hover:scale-[1.02] flex items-center justify-center gap-2 disabled:opacity-70"
+                >
+                  {loading ? (
+                    <>
+                      <div className="w-4 h-4 border-2 border-white/30 border-t-white rounded-full animate-spin" />
+                      Enviando...
+                    </>
+                  ) : (
+                    <>
+                      <Send className="w-4 h-4" />
+                      Enviar Mensagem
+                    </>
+                  )}
+                </Button>
+              </form>
+            )}
+          </div>
         </div>
       </div>
-
-      {/* Bottom diagonal */}
-      <div className="absolute bottom-0 left-0 right-0 h-16 bg-[oklch(0.985_0.004_90)]"
-        style={{ clipPath: "polygon(0 100%, 100% 0, 100% 100%, 0 100%)" }} />
     </section>
   );
 }

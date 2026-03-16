@@ -1,149 +1,163 @@
 /*
- * TESTIMONIALS SECTION — Modernismo Técnico Brasileiro
- * Light cream background, card carousel layout
- * Star ratings, client photos (initials avatars)
+ * FOOTER — Modernismo Técnico Brasileiro
+ * Dark green, organized columns, copyright
  */
 
-import { useEffect, useRef, useState } from "react";
-import { Star, Quote } from "lucide-react";
+import { Building2, Phone, Mail, MapPin, Instagram, Facebook, Youtube } from "lucide-react";
 
-const testimonials = [
-  {
-    name: "Carlos Eduardo Silva",
-    role: "Comprador — Casa de Alto Padrão",
-    initials: "CS",
-    color: "oklch(0.32 0.09 152)",
-    rating: 5,
-    text: "Encontrei a casa dos meus sonhos com a ajuda do corretor. Profissional muito atencioso que entendeu perfeitamente o que eu procurava. Toda a negociação foi tranquila e segura. Recomendo!",
-  },
-  {
-    name: "Ana Paula Ferreira",
-    role: "Compradora — Apartamento em Condomínio",
-    initials: "AF",
-    color: "oklch(0.52 0.13 38)",
-    rating: 5,
-    text: "O corretor me ajudou a encontrar o apartamento perfeito dentro do meu orçamento. Toda a parte burocrática foi resolvida com muita agilidade e segurança. Profissional extremamente competente e atencioso.",
-  },
-  {
-    name: "Roberto Mendes",
-    role: "Investidor — Compra de Imóvel para Locação",
-    initials: "RM",
-    color: "oklch(0.42 0.11 200)",
-    rating: 5,
-    text: "Comprei um imóvel para investimento através do corretor e o retorno foi excelente. Todo o processo foi conduzido com profissionalismo e transparência. Uma empresa que realmente entende do mercado imobiliário.",
-  },
-  {
-    name: "Mariana Costa",
-    role: "Vendedora — Casa de Família",
-    initials: "MC",
-    color: "oklch(0.32 0.09 152)",
-    rating: 5,
-    text: "Precisava vender minha casa rapidamente e o corretor conseguiu fechar o negócio em menos de 30 dias, pelo preço justo. Toda a documentação foi cuidada sem nenhum problema. Excelente serviço!",
-  },
-  {
-    name: "Paulo Henrique Alves",
-    role: "Comprador — Apartamento Reformado",
-    initials: "PA",
-    color: "oklch(0.52 0.13 38)",
-    rating: 5,
-    text: "Comprei um apartamento reformado e fiquei impressionado com a qualidade e a organização de tudo. O corretor foi pontual, cuidadoso e entregou tudo conforme o combinado. Profissional de excelente padrão!",
-  },
-  {
-    name: "Fernanda Lima",
-    role: "Locadora — Imóvel Comercial",
-    initials: "FL",
-    color: "oklch(0.42 0.11 200)",
-    rating: 5,
-    text: "Aluguei um espaço comercial através do corretor e todo o processo foi muito tranquilo. Contrato claro, atendimento rápido e suporte sempre que precisei. Parceria de longo prazo com certeza.",
-  },
+const quickLinks = [
+  { label: "Início", href: "#inicio" },
+  { label: "Sobre Nós", href: "#sobre" },
+  { label: "Serviços", href: "#servicos" },
+  { label: "Imóveis", href: "#imoveis" },
+  { label: "Contato", href: "#contato" },
 ];
 
-export default function TestimonialsSection() {
-  const [visible, setVisible] = useState(false);
-  const ref = useRef<HTMLDivElement>(null);
+const services = [
+  "Construção Residencial",
+  "Venda de Imóveis",
+  "Locação",
+  "Projetos Arquitetônicos",
+  "Reformas",
+  "Avaliação Imobiliária",
+];
 
-  useEffect(() => {
-    const observer = new IntersectionObserver(
-      ([entry]) => { if (entry.isIntersecting) setVisible(true); },
-      { threshold: 0.1 }
-    );
-    if (ref.current) observer.observe(ref.current);
-    return () => observer.disconnect();
-  }, []);
+export default function Footer() {
+  const handleNavClick = (href: string) => {
+    const el = document.querySelector(href);
+    if (el) el.scrollIntoView({ behavior: "smooth" });
+  };
 
   return (
-    <section ref={ref} className="py-24 lg:py-32 bg-[oklch(0.985_0.004_90)]">
-      <div className="container">
-        {/* Header */}
-        <div
-          className={`text-center max-w-2xl mx-auto mb-16 transition-all duration-700 ${
-            visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
-          }`}
-        >
-          <div className="inline-flex items-center gap-2 bg-[oklch(0.52_0.13_38)]/20 border border-[oklch(0.52_0.13_38)]/30 rounded-full px-4 py-1.5 mb-5">
-            <span className="font-inter text-xs font-medium text-[oklch(0.75_0.1_38)] tracking-widest uppercase">
-              Depoimentos
-            </span>
-          </div>
-          <h2 className="font-sora font-extrabold text-[oklch(0.12_0.04_152)] text-3xl lg:text-4xl leading-tight mb-4">
-            O Que Nossos Clientes Dizem
-          </h2>
-          <p className="font-inter text-[oklch(0.4_0.02_152)] text-lg">
-            Histórias reais de clientes satisfeitos que encontraram seu imóvel ideal conosco.
-          </p>
-        </div>
-
-        {/* Testimonials Grid */}
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {testimonials.map((testimonial, i) => (
-            <div
-              key={i}
-              className={`bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-all duration-500 ${
-                visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
-              }`}
-              style={{ transitionDelay: `${i * 100}ms` }}
-            >
-              {/* Star Rating */}
-              <div className="flex gap-1 mb-4">
-                {Array.from({ length: testimonial.rating }).map((_, j) => (
-                  <Star
-                    key={j}
-                    className="w-4 h-4 fill-[oklch(0.75_0.1_38)] text-[oklch(0.75_0.1_38)]"
-                  />
-                ))}
+    <footer className="bg-[oklch(0.12_0.04_152)] border-t border-white/10">
+      <div className="container py-16">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
+          {/* Brand Column */}
+          <div className="lg:col-span-1">
+            <div className="flex items-center gap-2.5 mb-5">
+              <div className="w-9 h-9 bg-[oklch(0.52_0.13_38)] rounded-lg flex items-center justify-center">
+                <Building2 className="w-5 h-5 text-white" />
               </div>
-
-              {/* Quote Icon */}
-              <Quote className="w-6 h-6 text-[oklch(0.52_0.13_38)]/30 mb-3" />
-
-              {/* Text */}
-              <p className="font-inter text-[oklch(0.4_0.02_152)] text-sm leading-relaxed mb-6">
-                "{testimonial.text}"
-              </p>
-
-              {/* Client Info */}
-              <div className="flex items-center gap-3">
-                <div
-                  className="w-10 h-10 rounded-full flex items-center justify-center flex-shrink-0"
-                  style={{ backgroundColor: testimonial.color }}
-                >
-                  <span className="font-sora font-bold text-white text-xs">
-                    {testimonial.initials}
-                  </span>
-                </div>
-                <div>
-                  <div className="font-sora font-semibold text-[oklch(0.12_0.04_152)] text-sm">
-                    {testimonial.name}
-                  </div>
-                  <div className="font-inter text-[oklch(0.4_0.02_152)] text-xs">
-                    {testimonial.role}
-                  </div>
-                </div>
+              <div className="flex flex-col leading-none">
+                <span className="font-sora font-extrabold text-white text-base tracking-tight">
+                  Universo Broker
+                </span>
+                <span className="font-inter text-[oklch(0.52_0.13_38)] text-xs font-medium tracking-widest uppercase">
+                  Imóveis
+                </span>
               </div>
             </div>
-          ))}
+            <p className="font-inter text-white/50 text-sm leading-relaxed mb-6">
+              Universo Broker é especialista em venda e locação de imóveis em Vitória e região.
+              Oferecemos as melhores opções de imóveis com atendimento personalizado.
+            </p>
+            {/* Social Links */}
+            <div className="flex gap-3">
+              {[
+                { icon: Instagram, href: "#", label: "Instagram" },
+                { icon: Facebook, href: "#", label: "Facebook" },
+                { icon: Youtube, href: "#", label: "YouTube" },
+              ].map(({ icon: Icon, href, label }) => (
+                <a
+                  key={label}
+                  href={href}
+                  aria-label={label}
+                  className="w-9 h-9 bg-white/10 hover:bg-[oklch(0.52_0.13_38)] rounded-lg flex items-center justify-center transition-colors duration-200"
+                >
+                  <Icon className="w-4 h-4 text-white" />
+                </a>
+              ))}
+            </div>
+          </div>
+
+          {/* Quick Links */}
+          <div>
+            <h4 className="font-sora font-bold text-white text-sm uppercase tracking-widest mb-5">
+              Navegação
+            </h4>
+            <ul className="space-y-2.5">
+              {quickLinks.map((link) => (
+                <li key={link.href}>
+                  <a
+                    href={link.href}
+                    onClick={(e) => { e.preventDefault(); handleNavClick(link.href); }}
+                    className="font-inter text-white/50 hover:text-white text-sm transition-colors duration-200 flex items-center gap-2 group"
+                  >
+                    <span className="w-1 h-1 bg-[oklch(0.52_0.13_38)] rounded-full group-hover:w-2 transition-all duration-200" />
+                    {link.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          {/* Services */}
+          <div>
+            <h4 className="font-sora font-bold text-white text-sm uppercase tracking-widest mb-5">
+              Serviços
+            </h4>
+            <ul className="space-y-2.5">
+              {services.map((service) => (
+                <li key={service}>
+                  <a
+                    href="#servicos"
+                    onClick={(e) => { e.preventDefault(); handleNavClick("#servicos"); }}
+                    className="font-inter text-white/50 hover:text-white text-sm transition-colors duration-200 flex items-center gap-2 group"
+                  >
+                    <span className="w-1 h-1 bg-[oklch(0.52_0.13_38)] rounded-full group-hover:w-2 transition-all duration-200" />
+                    {service}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          {/* Contact */}
+          <div>
+            <h4 className="font-sora font-bold text-white text-sm uppercase tracking-widest mb-5">
+              Contato
+            </h4>
+            <ul className="space-y-4">
+              <li className="flex items-start gap-3">
+                <Phone className="w-4 h-4 text-[oklch(0.65_0.1_38)] flex-shrink-0 mt-0.5" />
+              <div>
+                <div className="font-inter text-white/70 text-sm">(27) 99944-6342</div>
+                <div className="font-inter text-white/40 text-xs">WhatsApp disponível</div>
+              </div>
+              </li>
+              <li className="flex items-start gap-3">
+                <Mail className="w-4 h-4 text-[oklch(0.65_0.1_38)] flex-shrink-0 mt-0.5" />
+              <div>
+                <div className="font-inter text-white/70 text-sm">Universobrokerltda@gmail.com</div>
+                <div className="font-inter text-white/40 text-xs">Respondemos em 24h</div>
+              </div>
+              </li>
+              <li className="flex items-start gap-3">
+                <MapPin className="w-4 h-4 text-[oklch(0.65_0.1_38)] flex-shrink-0 mt-0.5" />
+              <div>
+                <div className="font-inter text-white/70 text-sm">Rua São Francisco, 31 — Centro</div>
+                <div className="font-inter text-white/40 text-xs">Vitória, ES — CEP 29015-200</div>
+              </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        {/* Bottom Bar */}
+        <div className="pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4">
+          <p className="font-inter text-white/30 text-xs text-center sm:text-left">
+            © {new Date().getFullYear()} Universo Broker Imóveis LTDA. Todos os direitos reservados.
+          </p>
+          <div className="flex gap-6">
+            <a href="#" className="font-inter text-white/30 hover:text-white/60 text-xs transition-colors">
+              Política de Privacidade
+            </a>
+            <a href="#" className="font-inter text-white/30 hover:text-white/60 text-xs transition-colors">
+              Termos de Uso
+            </a>
+          </div>
         </div>
       </div>
-    </section>
+    </footer>
   );
 }
