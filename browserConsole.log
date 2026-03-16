@@ -1,0 +1,384 @@
+[2026-03-16T01:34:55.229Z] Starting dev server with command: pnpm run dev
+[2026-03-16T01:34:55.891Z] 
+[2026-03-16T01:34:55.891Z] > construtora-imoveis-v2@1.0.0 dev /home/ubuntu/construtora-imoveis-v2
+[2026-03-16T01:34:55.891Z] > vite --host
+[2026-03-16T01:34:55.892Z] 
+[2026-03-16T01:34:56.402Z] 
+[2026-03-16T01:34:56.403Z] VITE v7.1.9  ready in 478 ms
+[2026-03-16T01:34:56.403Z] 
+[2026-03-16T01:34:56.403Z] ➜  Local:   http://localhost:3000/
+[2026-03-16T01:34:56.404Z] ➜  Network: http://169.254.0.21:3000/
+[2026-03-16T01:36:43.451Z] 9:36:43 PM [vite] (client) page reload index.html
+[2026-03-16T01:42:02.378Z] [baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+[2026-03-16T01:42:04.388Z] 9:42:04 PM [vite] (client) ✨ new dependencies optimized: @radix-ui/react-dialog
+[2026-03-16T01:42:04.389Z] 9:42:04 PM [vite] (client) ✨ optimized dependencies changed. reloading
+[2026-03-16T02:02:18.815Z] 10:02:18 PM [vite] (client) hmr update /src/index.css, /src/components/Navbar.tsx
+[2026-03-16T02:02:19.093Z] 10:02:19 PM [vite] Internal server error: /home/ubuntu/construtora-imoveis-v2/client/src/components/Navbar.tsx: Unexpected token (51:13)
+[2026-03-16T02:02:19.093Z] 
+[2026-03-16T02:02:19.094Z] 49 |             href="#inicio"
+[2026-03-16T02:02:19.094Z] 50 |             onClick={(e) => { e.preventDefault(); handleNavClick("#inicio"); }}
+[2026-03-16T02:02:19.094Z] > 51 |              <div className="flex items-center gap-2.5 group">
+[2026-03-16T02:02:19.094Z] |              ^
+[2026-03-16T02:02:19.094Z] 52 |             <img src={LOGO_URL} alt="Universo Broker" className="h-12 w-auto" />
+[2026-03-16T02:02:19.094Z] 53 |             <div className="flex flex-col leading-none">
+[2026-03-16T02:02:19.095Z] 54 |               <span className="font-sora font-800 text-white text-sm tracking-tight">
+[2026-03-16T02:02:19.095Z] Plugin: vite:react-babel
+[2026-03-16T02:02:19.095Z] File: /home/ubuntu/construtora-imoveis-v2/client/src/components/Navbar.tsx:51:13
+[2026-03-16T02:02:19.095Z] 49 |              href="#inicio"
+[2026-03-16T02:02:19.095Z] 50 |              onClick={(e) => { e.preventDefault(); handleNavClick("#inicio"); }}
+[2026-03-16T02:02:19.095Z] 51 |               <div className="flex items-center gap-2.5 group">
+[2026-03-16T02:02:19.096Z] |               ^
+[2026-03-16T02:02:19.096Z] 52 |              <img src={LOGO_URL} alt="Universo Broker" className="h-12 w-auto" />
+[2026-03-16T02:02:19.096Z] 53 |              <div className="flex flex-col leading-none">
+[2026-03-16T02:02:19.096Z] at constructor (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:367:19)
+[2026-03-16T02:02:19.096Z] at TypeScriptParserMixin.raise (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:6630:19)
+[2026-03-16T02:02:19.096Z] at TypeScriptParserMixin.unexpected (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:6650:16)
+[2026-03-16T02:02:19.097Z] at TypeScriptParserMixin.jsxParseIdentifier (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:4602:12)
+[2026-03-16T02:02:19.097Z] at TypeScriptParserMixin.jsxParseNamespacedName (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:4609:23)
+[2026-03-16T02:02:19.097Z] at TypeScriptParserMixin.jsxParseAttribute (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:4685:22)
+[2026-03-16T02:02:19.097Z] at TypeScriptParserMixin.jsxParseOpeningElementAfterName (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:4700:28)
+[2026-03-16T02:02:19.097Z] at TypeScriptParserMixin.jsxParseOpeningElementAfterName (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:10067:18)
+[2026-03-16T02:02:19.097Z] at TypeScriptParserMixin.jsxParseOpeningElementAt (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:4695:17)
+[2026-03-16T02:02:19.098Z] at TypeScriptParserMixin.jsxParseElementAt (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:4719:33)
+[2026-03-16T02:02:19.098Z] at TypeScriptParserMixin.jsxParseElementAt (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:4731:32)
+[2026-03-16T02:02:19.098Z] at TypeScriptParserMixin.jsxParseElementAt (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:4731:32)
+[2026-03-16T02:02:19.098Z] at TypeScriptParserMixin.jsxParseElementAt (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:4731:32)
+[2026-03-16T02:02:19.098Z] at TypeScriptParserMixin.jsxParseElement (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:4782:17)
+[2026-03-16T02:02:19.099Z] at TypeScriptParserMixin.parseExprAtom (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:4792:19)
+[2026-03-16T02:02:19.099Z] at TypeScriptParserMixin.parseExprSubscripts (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:11085:23)
+[2026-03-16T02:02:19.099Z] at TypeScriptParserMixin.parseUpdate (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:11070:21)
+[2026-03-16T02:02:19.099Z] at TypeScriptParserMixin.parseMaybeUnary (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:11050:23)
+[2026-03-16T02:02:19.099Z] at TypeScriptParserMixin.parseMaybeUnary (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:9857:18)
+[2026-03-16T02:02:19.100Z] at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:10903:61)
+[2026-03-16T02:02:19.100Z] at TypeScriptParserMixin.parseExprOps (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:10908:23)
+[2026-03-16T02:02:19.100Z] at TypeScriptParserMixin.parseMaybeConditional (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:10885:23)
+[2026-03-16T02:02:19.101Z] at TypeScriptParserMixin.parseMaybeAssign (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:10835:21)
+[2026-03-16T02:02:19.101Z] at /home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:9795:39
+[2026-03-16T02:02:19.101Z] at TypeScriptParserMixin.tryParse (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:6938:20)
+[2026-03-16T02:02:19.101Z] at TypeScriptParserMixin.parseMaybeAssign (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:9795:18)
+[2026-03-16T02:02:19.101Z] at /home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:10804:39
+[2026-03-16T02:02:19.102Z] at TypeScriptParserMixin.allowInAnd (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:12436:12)
+[2026-03-16T02:02:19.102Z] at TypeScriptParserMixin.parseMaybeAssignAllowIn (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:10804:17)
+[2026-03-16T02:02:19.102Z] at TypeScriptParserMixin.parseMaybeAssignAllowInOrVoidPattern (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:12503:17)
+[2026-03-16T02:02:19.102Z] at TypeScriptParserMixin.parseParenAndDistinguishExpression (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:11683:28)
+[2026-03-16T02:02:19.103Z] at TypeScriptParserMixin.parseExprAtom (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:11335:23)
+[2026-03-16T02:02:19.103Z] at TypeScriptParserMixin.parseExprAtom (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:4797:20)
+[2026-03-16T02:02:19.103Z] at TypeScriptParserMixin.parseExprSubscripts (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:11085:23)
+[2026-03-16T02:02:19.103Z] at TypeScriptParserMixin.parseUpdate (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:11070:21)
+[2026-03-16T02:02:19.104Z] at TypeScriptParserMixin.parseMaybeUnary (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:11050:23)
+[2026-03-16T02:02:19.104Z] at TypeScriptParserMixin.parseMaybeUnary (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:9857:18)
+[2026-03-16T02:02:19.104Z] at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:10903:61)
+[2026-03-16T02:02:19.104Z] at TypeScriptParserMixin.parseExprOps (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:10908:23)
+[2026-03-16T02:02:19.105Z] at TypeScriptParserMixin.parseMaybeConditional (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:10885:23)
+[2026-03-16T02:02:19.105Z] at TypeScriptParserMixin.parseMaybeAssign (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:10835:21)
+[2026-03-16T02:02:19.105Z] at TypeScriptParserMixin.parseMaybeAssign (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:9806:20)
+[2026-03-16T02:02:19.105Z] at TypeScriptParserMixin.parseExpressionBase (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:10788:23)
+[2026-03-16T02:02:19.106Z] at /home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:10784:39
+[2026-03-16T02:02:19.106Z] at TypeScriptParserMixin.allowInAnd (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:12431:16)
+[2026-03-16T02:02:19.107Z] at TypeScriptParserMixin.parseExpression (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:10784:17)
+[2026-03-16T02:02:19.107Z] at TypeScriptParserMixin.parseReturnStatement (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:13151:28)
+[2026-03-16T02:02:19.107Z] at TypeScriptParserMixin.parseStatementContent (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:12807:21)
+[2026-03-16T02:02:19.108Z] at TypeScriptParserMixin.parseStatementContent (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:9532:18)
+[2026-03-16T02:02:19.108Z] at TypeScriptParserMixin.parseStatementLike (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:12776:17)
+[2026-03-16T02:02:25.889Z] 10:02:25 PM [vite] (client) Pre-transform error: /home/ubuntu/construtora-imoveis-v2/client/src/components/Navbar.tsx: Unexpected token (51:13)
+[2026-03-16T02:02:25.890Z] 
+[2026-03-16T02:02:25.890Z] 49 |             href="#inicio"
+[2026-03-16T02:02:25.890Z] 50 |             onClick={(e) => { e.preventDefault(); handleNavClick("#inicio"); }}
+[2026-03-16T02:02:25.891Z] > 51 |              <div className="flex items-center gap-2.5 group">
+[2026-03-16T02:02:25.891Z] |              ^
+[2026-03-16T02:02:25.891Z] 52 |             <img src={LOGO_URL} alt="Universo Broker" className="h-12 w-auto" />
+[2026-03-16T02:02:25.891Z] 53 |             <div className="flex flex-col leading-none">
+[2026-03-16T02:02:25.891Z] 54 |               <span className="font-sora font-800 text-white text-sm tracking-tight">
+[2026-03-16T02:02:25.892Z] Plugin: vite:react-babel
+[2026-03-16T02:02:25.892Z] File: /home/ubuntu/construtora-imoveis-v2/client/src/components/Navbar.tsx:51:13
+[2026-03-16T02:02:25.892Z] 49 |              href="#inicio"
+[2026-03-16T02:02:25.892Z] 50 |              onClick={(e) => { e.preventDefault(); handleNavClick("#inicio"); }}
+[2026-03-16T02:02:25.892Z] 51 |               <div className="flex items-center gap-2.5 group">
+[2026-03-16T02:02:25.892Z] |               ^
+[2026-03-16T02:02:25.893Z] 52 |              <img src={LOGO_URL} alt="Universo Broker" className="h-12 w-auto" />
+[2026-03-16T02:02:25.893Z] 53 |              <div className="flex flex-col leading-none">
+[2026-03-16T02:02:27.777Z] 10:02:27 PM [vite] Internal server error: /home/ubuntu/construtora-imoveis-v2/client/src/components/Navbar.tsx: Unexpected token (51:13)
+[2026-03-16T02:02:27.778Z] 
+[2026-03-16T02:02:27.778Z] 49 |             href="#inicio"
+[2026-03-16T02:02:27.778Z] 50 |             onClick={(e) => { e.preventDefault(); handleNavClick("#inicio"); }}
+[2026-03-16T02:02:27.778Z] > 51 |              <div className="flex items-center gap-2.5 group">
+[2026-03-16T02:02:27.779Z] |              ^
+[2026-03-16T02:02:27.779Z] 52 |             <img src={LOGO_URL} alt="Universo Broker" className="h-12 w-auto" />
+[2026-03-16T02:02:27.779Z] 53 |             <div className="flex flex-col leading-none">
+[2026-03-16T02:02:27.779Z] 54 |               <span className="font-sora font-800 text-white text-sm tracking-tight">
+[2026-03-16T02:02:27.780Z] Plugin: vite:react-babel
+[2026-03-16T02:02:27.780Z] File: /home/ubuntu/construtora-imoveis-v2/client/src/components/Navbar.tsx:51:13
+[2026-03-16T02:02:27.780Z] 49 |              href="#inicio"
+[2026-03-16T02:02:27.780Z] 50 |              onClick={(e) => { e.preventDefault(); handleNavClick("#inicio"); }}
+[2026-03-16T02:02:27.780Z] 51 |               <div className="flex items-center gap-2.5 group">
+[2026-03-16T02:02:27.781Z] |               ^
+[2026-03-16T02:02:27.781Z] 52 |              <img src={LOGO_URL} alt="Universo Broker" className="h-12 w-auto" />
+[2026-03-16T02:02:27.781Z] 53 |              <div className="flex flex-col leading-none">
+[2026-03-16T02:02:27.781Z] at constructor (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:367:19)
+[2026-03-16T02:02:27.781Z] at TypeScriptParserMixin.raise (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:6630:19)
+[2026-03-16T02:02:27.781Z] at TypeScriptParserMixin.unexpected (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:6650:16)
+[2026-03-16T02:02:27.782Z] at TypeScriptParserMixin.jsxParseIdentifier (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:4602:12)
+[2026-03-16T02:02:27.782Z] at TypeScriptParserMixin.jsxParseNamespacedName (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:4609:23)
+[2026-03-16T02:02:27.782Z] at TypeScriptParserMixin.jsxParseAttribute (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:4685:22)
+[2026-03-16T02:02:27.782Z] at TypeScriptParserMixin.jsxParseOpeningElementAfterName (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:4700:28)
+[2026-03-16T02:02:27.782Z] at TypeScriptParserMixin.jsxParseOpeningElementAfterName (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:10067:18)
+[2026-03-16T02:02:27.783Z] at TypeScriptParserMixin.jsxParseOpeningElementAt (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:4695:17)
+[2026-03-16T02:02:27.783Z] at TypeScriptParserMixin.jsxParseElementAt (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:4719:33)
+[2026-03-16T02:02:27.783Z] at TypeScriptParserMixin.jsxParseElementAt (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:4731:32)
+[2026-03-16T02:02:27.783Z] at TypeScriptParserMixin.jsxParseElementAt (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:4731:32)
+[2026-03-16T02:02:27.783Z] at TypeScriptParserMixin.jsxParseElementAt (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:4731:32)
+[2026-03-16T02:02:27.784Z] at TypeScriptParserMixin.jsxParseElement (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:4782:17)
+[2026-03-16T02:02:27.784Z] at TypeScriptParserMixin.parseExprAtom (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:4792:19)
+[2026-03-16T02:02:27.784Z] at TypeScriptParserMixin.parseExprSubscripts (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:11085:23)
+[2026-03-16T02:02:27.784Z] at TypeScriptParserMixin.parseUpdate (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:11070:21)
+[2026-03-16T02:02:27.784Z] at TypeScriptParserMixin.parseMaybeUnary (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:11050:23)
+[2026-03-16T02:02:27.785Z] at TypeScriptParserMixin.parseMaybeUnary (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:9857:18)
+[2026-03-16T02:02:27.785Z] at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:10903:61)
+[2026-03-16T02:02:27.785Z] at TypeScriptParserMixin.parseExprOps (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:10908:23)
+[2026-03-16T02:02:27.785Z] at TypeScriptParserMixin.parseMaybeConditional (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:10885:23)
+[2026-03-16T02:02:27.785Z] at TypeScriptParserMixin.parseMaybeAssign (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:10835:21)
+[2026-03-16T02:02:27.785Z] at /home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:9795:39
+[2026-03-16T02:02:27.786Z] at TypeScriptParserMixin.tryParse (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:6938:20)
+[2026-03-16T02:02:27.786Z] at TypeScriptParserMixin.parseMaybeAssign (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:9795:18)
+[2026-03-16T02:02:27.786Z] at /home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:10804:39
+[2026-03-16T02:02:27.786Z] at TypeScriptParserMixin.allowInAnd (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:12436:12)
+[2026-03-16T02:02:27.786Z] at TypeScriptParserMixin.parseMaybeAssignAllowIn (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:10804:17)
+[2026-03-16T02:02:27.786Z] at TypeScriptParserMixin.parseMaybeAssignAllowInOrVoidPattern (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:12503:17)
+[2026-03-16T02:02:27.787Z] at TypeScriptParserMixin.parseParenAndDistinguishExpression (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:11683:28)
+[2026-03-16T02:02:27.787Z] at TypeScriptParserMixin.parseExprAtom (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:11335:23)
+[2026-03-16T02:02:27.787Z] at TypeScriptParserMixin.parseExprAtom (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:4797:20)
+[2026-03-16T02:02:27.787Z] at TypeScriptParserMixin.parseExprSubscripts (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:11085:23)
+[2026-03-16T02:02:27.787Z] at TypeScriptParserMixin.parseUpdate (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:11070:21)
+[2026-03-16T02:02:27.788Z] at TypeScriptParserMixin.parseMaybeUnary (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:11050:23)
+[2026-03-16T02:02:27.788Z] at TypeScriptParserMixin.parseMaybeUnary (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:9857:18)
+[2026-03-16T02:02:27.788Z] at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:10903:61)
+[2026-03-16T02:02:27.788Z] at TypeScriptParserMixin.parseExprOps (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:10908:23)
+[2026-03-16T02:02:27.788Z] at TypeScriptParserMixin.parseMaybeConditional (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:10885:23)
+[2026-03-16T02:02:27.789Z] at TypeScriptParserMixin.parseMaybeAssign (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:10835:21)
+[2026-03-16T02:02:27.789Z] at TypeScriptParserMixin.parseMaybeAssign (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:9806:20)
+[2026-03-16T02:02:27.789Z] at TypeScriptParserMixin.parseExpressionBase (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:10788:23)
+[2026-03-16T02:02:27.789Z] at /home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:10784:39
+[2026-03-16T02:02:27.789Z] at TypeScriptParserMixin.allowInAnd (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:12431:16)
+[2026-03-16T02:02:27.789Z] at TypeScriptParserMixin.parseExpression (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:10784:17)
+[2026-03-16T02:02:27.790Z] at TypeScriptParserMixin.parseReturnStatement (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:13151:28)
+[2026-03-16T02:02:27.790Z] at TypeScriptParserMixin.parseStatementContent (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:12807:21)
+[2026-03-16T02:02:27.790Z] at TypeScriptParserMixin.parseStatementContent (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:9532:18)
+[2026-03-16T02:02:27.790Z] at TypeScriptParserMixin.parseStatementLike (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:12776:17)
+[2026-03-16T02:02:30.679Z] 10:02:30 PM [vite] (client) hmr update /src/index.css, /src/components/Navbar.tsx
+[2026-03-16T02:02:39.946Z] 10:02:39 PM [vite] (client) hmr update /src/index.css, /src/components/ContactSection.tsx
+[2026-03-16T02:02:51.604Z] 10:02:51 PM [vite] (client) hmr update /src/index.css, /src/components/Footer.tsx
+[2026-03-16T02:03:18.269Z] 10:03:18 PM [vite] (client) hmr update /src/index.css, /src/components/PropertiesSection.tsx
+[2026-03-16T02:03:23.952Z] Dev server process group stopped
+[2026-03-16T02:03:23.955Z] ELIFECYCLE  Command failed.
+[2026-03-16T02:03:23.972Z] Dev server exited with code -15
+[2026-03-16T02:03:26.972Z] Starting dev server with command: pnpm run dev
+[2026-03-16T02:03:27.512Z] 
+[2026-03-16T02:03:27.513Z] > construtora-imoveis-v2@1.0.0 dev /home/ubuntu/construtora-imoveis-v2
+[2026-03-16T02:03:27.513Z] > vite --host
+[2026-03-16T02:03:27.513Z] 
+[2026-03-16T02:03:27.850Z] 
+[2026-03-16T02:03:27.850Z] VITE v7.1.9  ready in 306 ms
+[2026-03-16T02:03:27.851Z] 
+[2026-03-16T02:03:27.851Z] ➜  Local:   http://localhost:3000/
+[2026-03-16T02:03:27.852Z] ➜  Network: http://169.254.0.21:3000/
+[2026-03-16T02:03:28.541Z] [baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+[2026-03-16T02:13:05.562Z] 10:13:05 PM [vite] (client) hmr update /src/index.css, /src/components/Footer.tsx
+[2026-03-16T02:13:05.862Z] 10:13:05 PM [vite] Internal server error: /home/ubuntu/construtora-imoveis-v2/client/src/components/Footer.tsx: Expected corresponding JSX closing tag for <span>. (47:12)
+[2026-03-16T02:13:05.862Z] 
+[2026-03-16T02:13:05.862Z] 45 |                 Imóveis
+[2026-03-16T02:13:05.863Z] 46 |               </span>div>
+[2026-03-16T02:13:05.863Z] > 47 |             </div>
+[2026-03-16T02:13:05.863Z] |             ^
+[2026-03-16T02:13:05.863Z] 48 |             <p className="font-inter text-white/50 text-sm leading-relaxed mb-6">
+[2026-03-16T02:13:05.863Z] 49 |               Universo Broker é especialista em venda e locação de imóveis em Vitória e região.
+[2026-03-16T02:13:05.864Z] 50 |               Oferecemos as melhores opções de imóveis com atendimento personalizado.
+[2026-03-16T02:13:05.864Z] Plugin: vite:react-babel
+[2026-03-16T02:13:05.864Z] File: /home/ubuntu/construtora-imoveis-v2/client/src/components/Footer.tsx:47:12
+[2026-03-16T02:13:05.864Z] 45 |                  Imóveis
+[2026-03-16T02:13:05.864Z] 46 |                </span>div>
+[2026-03-16T02:13:05.864Z] 47 |              </div>
+[2026-03-16T02:13:05.865Z] |              ^
+[2026-03-16T02:13:05.865Z] 48 |              <p className="font-inter text-white/50 text-sm leading-relaxed mb-6">
+[2026-03-16T02:13:05.865Z] 49 |                Universo Broker é especialista em venda e locação de imóveis em Vitória e região.
+[2026-03-16T02:13:05.865Z] at constructor (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:367:19)
+[2026-03-16T02:13:05.865Z] at TypeScriptParserMixin.raise (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:6630:19)
+[2026-03-16T02:13:05.865Z] at TypeScriptParserMixin.jsxParseElementAt (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:4760:16)
+[2026-03-16T02:13:05.866Z] at TypeScriptParserMixin.jsxParseElementAt (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:4731:32)
+[2026-03-16T02:13:05.866Z] at TypeScriptParserMixin.jsxParseElementAt (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:4731:32)
+[2026-03-16T02:13:05.866Z] at TypeScriptParserMixin.jsxParseElementAt (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:4731:32)
+[2026-03-16T02:13:05.867Z] at TypeScriptParserMixin.jsxParseElementAt (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:4731:32)
+[2026-03-16T02:13:05.867Z] at TypeScriptParserMixin.jsxParseElementAt (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:4731:32)
+[2026-03-16T02:13:05.867Z] at TypeScriptParserMixin.jsxParseElementAt (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:4731:32)
+[2026-03-16T02:13:05.867Z] at TypeScriptParserMixin.jsxParseElement (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:4782:17)
+[2026-03-16T02:13:05.867Z] at TypeScriptParserMixin.parseExprAtom (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:4792:19)
+[2026-03-16T02:13:05.868Z] at TypeScriptParserMixin.parseExprSubscripts (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:11085:23)
+[2026-03-16T02:13:05.868Z] at TypeScriptParserMixin.parseUpdate (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:11070:21)
+[2026-03-16T02:13:05.868Z] at TypeScriptParserMixin.parseMaybeUnary (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:11050:23)
+[2026-03-16T02:13:05.868Z] at TypeScriptParserMixin.parseMaybeUnary (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:9857:18)
+[2026-03-16T02:13:05.868Z] at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:10903:61)
+[2026-03-16T02:13:05.869Z] at TypeScriptParserMixin.parseExprOps (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:10908:23)
+[2026-03-16T02:13:05.869Z] at TypeScriptParserMixin.parseMaybeConditional (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:10885:23)
+[2026-03-16T02:13:05.869Z] at TypeScriptParserMixin.parseMaybeAssign (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:10835:21)
+[2026-03-16T02:13:05.869Z] at /home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:9795:39
+[2026-03-16T02:13:05.869Z] at TypeScriptParserMixin.tryParse (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:6938:20)
+[2026-03-16T02:13:05.870Z] at TypeScriptParserMixin.parseMaybeAssign (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:9795:18)
+[2026-03-16T02:13:05.870Z] at /home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:10804:39
+[2026-03-16T02:13:05.870Z] at TypeScriptParserMixin.allowInAnd (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:12436:12)
+[2026-03-16T02:13:05.870Z] at TypeScriptParserMixin.parseMaybeAssignAllowIn (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:10804:17)
+[2026-03-16T02:13:05.870Z] at TypeScriptParserMixin.parseMaybeAssignAllowInOrVoidPattern (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:12503:17)
+[2026-03-16T02:13:05.870Z] at TypeScriptParserMixin.parseParenAndDistinguishExpression (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:11683:28)
+[2026-03-16T02:13:05.871Z] at TypeScriptParserMixin.parseExprAtom (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:11335:23)
+[2026-03-16T02:13:05.871Z] at TypeScriptParserMixin.parseExprAtom (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:4797:20)
+[2026-03-16T02:13:05.871Z] at TypeScriptParserMixin.parseExprSubscripts (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:11085:23)
+[2026-03-16T02:13:05.871Z] at TypeScriptParserMixin.parseUpdate (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:11070:21)
+[2026-03-16T02:13:05.871Z] at TypeScriptParserMixin.parseMaybeUnary (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:11050:23)
+[2026-03-16T02:13:05.871Z] at TypeScriptParserMixin.parseMaybeUnary (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:9857:18)
+[2026-03-16T02:13:05.872Z] at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:10903:61)
+[2026-03-16T02:13:05.872Z] at TypeScriptParserMixin.parseExprOps (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:10908:23)
+[2026-03-16T02:13:05.872Z] at TypeScriptParserMixin.parseMaybeConditional (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:10885:23)
+[2026-03-16T02:13:05.872Z] at TypeScriptParserMixin.parseMaybeAssign (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:10835:21)
+[2026-03-16T02:13:05.872Z] at TypeScriptParserMixin.parseMaybeAssign (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:9806:20)
+[2026-03-16T02:13:05.872Z] at TypeScriptParserMixin.parseExpressionBase (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:10788:23)
+[2026-03-16T02:13:05.873Z] at /home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:10784:39
+[2026-03-16T02:13:05.873Z] at TypeScriptParserMixin.allowInAnd (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:12431:16)
+[2026-03-16T02:13:05.873Z] at TypeScriptParserMixin.parseExpression (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:10784:17)
+[2026-03-16T02:13:05.873Z] at TypeScriptParserMixin.parseReturnStatement (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:13151:28)
+[2026-03-16T02:13:05.873Z] at TypeScriptParserMixin.parseStatementContent (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:12807:21)
+[2026-03-16T02:13:05.874Z] at TypeScriptParserMixin.parseStatementContent (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:9532:18)
+[2026-03-16T02:13:05.874Z] at TypeScriptParserMixin.parseStatementLike (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:12776:17)
+[2026-03-16T02:13:05.874Z] at TypeScriptParserMixin.parseStatementListItem (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:12756:17)
+[2026-03-16T02:13:05.874Z] at TypeScriptParserMixin.parseBlockOrModuleBlockBody (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:13325:61)
+[2026-03-16T02:13:05.874Z] at TypeScriptParserMixin.parseBlockBody (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:13318:10)
+[2026-03-16T02:13:05.875Z] at TypeScriptParserMixin.parseBlock (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:13306:10)
+[2026-03-16T02:13:19.354Z] 10:13:19 PM [vite] (client) hmr update /src/index.css, /src/components/Footer.tsx
+[2026-03-16T02:13:29.212Z] 10:13:29 PM [vite] (client) hmr update /src/index.css, /src/components/HeroSection.tsx
+[2026-03-16T02:13:29.488Z] 10:13:29 PM [vite] Internal server error: /home/ubuntu/construtora-imoveis-v2/client/src/components/HeroSection.tsx: Unexpected token (52:14)
+[2026-03-16T02:13:29.488Z] 
+[2026-03-16T02:13:29.489Z] 50 |           {/* Badge */}
+[2026-03-16T02:13:29.489Z] 51 |           <div
+[2026-03-16T02:13:29.489Z] > 52 |               <div className="inline-flex items-center gap-2 bg-[oklch(0.52_0.13_38)]/20 border border-[oklch(0.52_0.13_38)]/40 rounded-full px-4 py-1.5 mb-6 transition-all duration-700 ${
+[2026-03-16T02:13:29.489Z] |               ^
+[2026-03-16T02:13:29.489Z] 53 |               visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
+[2026-03-16T02:13:29.489Z] 54 |             }">
+[2026-03-16T02:13:29.489Z] 55 |             <MapPin className="w-3.5 h-3.5 text-[oklch(0.75_0.1_38)]" />
+[2026-03-16T02:13:29.490Z] Plugin: vite:react-babel
+[2026-03-16T02:13:29.490Z] File: /home/ubuntu/construtora-imoveis-v2/client/src/components/HeroSection.tsx:52:14
+[2026-03-16T02:13:29.490Z] 50 |            {/* Badge */}
+[2026-03-16T02:13:29.490Z] 51 |            <div
+[2026-03-16T02:13:29.490Z] 52 |                <div className="inline-flex items-center gap-2 bg-[oklch(0.52_0.13_38)]/20 border border-[oklch(0.52_0....
+[2026-03-16T02:13:29.490Z] |                ^
+[2026-03-16T02:13:29.490Z] 53 |                visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
+[2026-03-16T02:13:29.490Z] 54 |              }">
+[2026-03-16T02:13:29.491Z] at constructor (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:367:19)
+[2026-03-16T02:13:29.491Z] at TypeScriptParserMixin.raise (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:6630:19)
+[2026-03-16T02:13:29.491Z] at TypeScriptParserMixin.unexpected (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:6650:16)
+[2026-03-16T02:13:29.491Z] at TypeScriptParserMixin.jsxParseIdentifier (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:4602:12)
+[2026-03-16T02:13:29.491Z] at TypeScriptParserMixin.jsxParseNamespacedName (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:4609:23)
+[2026-03-16T02:13:29.491Z] at TypeScriptParserMixin.jsxParseAttribute (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:4685:22)
+[2026-03-16T02:13:29.492Z] at TypeScriptParserMixin.jsxParseOpeningElementAfterName (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:4700:28)
+[2026-03-16T02:13:29.492Z] at TypeScriptParserMixin.jsxParseOpeningElementAfterName (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:10067:18)
+[2026-03-16T02:13:29.492Z] at TypeScriptParserMixin.jsxParseOpeningElementAt (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:4695:17)
+[2026-03-16T02:13:29.492Z] at TypeScriptParserMixin.jsxParseElementAt (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:4719:33)
+[2026-03-16T02:13:29.492Z] at TypeScriptParserMixin.jsxParseElementAt (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:4731:32)
+[2026-03-16T02:13:29.492Z] at TypeScriptParserMixin.jsxParseElementAt (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:4731:32)
+[2026-03-16T02:13:29.493Z] at TypeScriptParserMixin.jsxParseElementAt (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:4731:32)
+[2026-03-16T02:13:29.493Z] at TypeScriptParserMixin.jsxParseElement (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:4782:17)
+[2026-03-16T02:13:29.493Z] at TypeScriptParserMixin.parseExprAtom (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:4792:19)
+[2026-03-16T02:13:29.493Z] at TypeScriptParserMixin.parseExprSubscripts (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:11085:23)
+[2026-03-16T02:13:29.494Z] at TypeScriptParserMixin.parseUpdate (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:11070:21)
+[2026-03-16T02:13:29.494Z] at TypeScriptParserMixin.parseMaybeUnary (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:11050:23)
+[2026-03-16T02:13:29.494Z] at TypeScriptParserMixin.parseMaybeUnary (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:9857:18)
+[2026-03-16T02:13:29.494Z] at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:10903:61)
+[2026-03-16T02:13:29.495Z] at TypeScriptParserMixin.parseExprOps (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:10908:23)
+[2026-03-16T02:13:29.495Z] at TypeScriptParserMixin.parseMaybeConditional (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:10885:23)
+[2026-03-16T02:13:29.495Z] at TypeScriptParserMixin.parseMaybeAssign (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:10835:21)
+[2026-03-16T02:13:29.495Z] at /home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:9795:39
+[2026-03-16T02:13:29.495Z] at TypeScriptParserMixin.tryParse (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:6938:20)
+[2026-03-16T02:13:29.496Z] at TypeScriptParserMixin.parseMaybeAssign (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:9795:18)
+[2026-03-16T02:13:29.496Z] at /home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:10804:39
+[2026-03-16T02:13:29.496Z] at TypeScriptParserMixin.allowInAnd (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:12436:12)
+[2026-03-16T02:13:29.496Z] at TypeScriptParserMixin.parseMaybeAssignAllowIn (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:10804:17)
+[2026-03-16T02:13:29.496Z] at TypeScriptParserMixin.parseMaybeAssignAllowInOrVoidPattern (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:12503:17)
+[2026-03-16T02:13:29.497Z] at TypeScriptParserMixin.parseParenAndDistinguishExpression (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:11683:28)
+[2026-03-16T02:13:29.498Z] at TypeScriptParserMixin.parseExprAtom (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:11335:23)
+[2026-03-16T02:13:29.499Z] at TypeScriptParserMixin.parseExprAtom (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:4797:20)
+[2026-03-16T02:13:29.500Z] at TypeScriptParserMixin.parseExprSubscripts (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:11085:23)
+[2026-03-16T02:13:29.500Z] at TypeScriptParserMixin.parseUpdate (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:11070:21)
+[2026-03-16T02:13:29.500Z] at TypeScriptParserMixin.parseMaybeUnary (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:11050:23)
+[2026-03-16T02:13:29.500Z] at TypeScriptParserMixin.parseMaybeUnary (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:9857:18)
+[2026-03-16T02:13:29.501Z] at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:10903:61)
+[2026-03-16T02:13:29.501Z] at TypeScriptParserMixin.parseExprOps (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:10908:23)
+[2026-03-16T02:13:29.501Z] at TypeScriptParserMixin.parseMaybeConditional (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:10885:23)
+[2026-03-16T02:13:29.501Z] at TypeScriptParserMixin.parseMaybeAssign (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:10835:21)
+[2026-03-16T02:13:29.502Z] at TypeScriptParserMixin.parseMaybeAssign (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:9806:20)
+[2026-03-16T02:13:29.502Z] at TypeScriptParserMixin.parseExpressionBase (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:10788:23)
+[2026-03-16T02:13:29.502Z] at /home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:10784:39
+[2026-03-16T02:13:29.502Z] at TypeScriptParserMixin.allowInAnd (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:12431:16)
+[2026-03-16T02:13:29.502Z] at TypeScriptParserMixin.parseExpression (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:10784:17)
+[2026-03-16T02:13:29.502Z] at TypeScriptParserMixin.parseReturnStatement (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:13151:28)
+[2026-03-16T02:13:29.503Z] at TypeScriptParserMixin.parseStatementContent (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:12807:21)
+[2026-03-16T02:13:29.503Z] at TypeScriptParserMixin.parseStatementContent (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:9532:18)
+[2026-03-16T02:13:29.503Z] at TypeScriptParserMixin.parseStatementLike (/home/ubuntu/construtora-imoveis-v2/node_modules/.pnpm/@babel+parser@7.28.4/node_modules/@babel/parser/lib/index.js:12776:17)
+[2026-03-16T02:13:46.315Z] 10:13:46 PM [vite] (client) hmr update /src/index.css, /src/components/HeroSection.tsx
+[2026-03-16T02:13:52.600Z] Dev server process group stopped
+[2026-03-16T02:13:52.602Z] ELIFECYCLE  Command failed.
+[2026-03-16T02:13:52.613Z] Dev server exited with code -15
+[2026-03-16T02:13:55.615Z] Starting dev server with command: pnpm run dev
+[2026-03-16T02:13:56.122Z] 
+[2026-03-16T02:13:56.122Z] > construtora-imoveis-v2@1.0.0 dev /home/ubuntu/construtora-imoveis-v2
+[2026-03-16T02:13:56.122Z] > vite --host
+[2026-03-16T02:13:56.123Z] 
+[2026-03-16T02:13:56.393Z] 
+[2026-03-16T02:13:56.393Z] VITE v7.1.9  ready in 240 ms
+[2026-03-16T02:13:56.393Z] 
+[2026-03-16T02:13:56.394Z] ➜  Local:   http://localhost:3000/
+[2026-03-16T02:13:56.394Z] ➜  Network: http://169.254.0.21:3000/
+[2026-03-16T02:13:57.857Z] [baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+[2026-03-16T02:14:12.783Z] 10:14:12 PM [vite] (client) hmr update /src/index.css, /src/components/Navbar.tsx
+[2026-03-16T02:14:24.463Z] 10:14:24 PM [vite] (client) hmr update /src/index.css, /src/components/Navbar.tsx
+[2026-03-16T02:14:31.048Z] Dev server process group stopped
+[2026-03-16T02:14:31.050Z] ELIFECYCLE  Command failed.
+[2026-03-16T02:14:31.059Z] Dev server exited with code -15
+[2026-03-16T02:14:34.064Z] Starting dev server with command: pnpm run dev
+[2026-03-16T02:14:34.565Z] 
+[2026-03-16T02:14:34.565Z] > construtora-imoveis-v2@1.0.0 dev /home/ubuntu/construtora-imoveis-v2
+[2026-03-16T02:14:34.566Z] > vite --host
+[2026-03-16T02:14:34.566Z] 
+[2026-03-16T02:14:34.830Z] 
+[2026-03-16T02:14:34.831Z] VITE v7.1.9  ready in 236 ms
+[2026-03-16T02:14:34.831Z] 
+[2026-03-16T02:14:34.831Z] ➜  Local:   http://localhost:3000/
+[2026-03-16T02:14:34.832Z] ➜  Network: http://169.254.0.21:3000/
+[2026-03-16T02:14:36.282Z] [baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+[2026-03-16T02:19:39.075Z] 10:19:39 PM [vite] (client) hmr update /src/index.css, /src/components/HeroSection.tsx
+[2026-03-16T02:19:44.156Z] Dev server process group stopped
+[2026-03-16T02:19:44.158Z] ELIFECYCLE  Command failed.
+[2026-03-16T02:19:44.168Z] Dev server exited with code -15
+[2026-03-16T02:19:47.160Z] Starting dev server with command: pnpm run dev
+[2026-03-16T02:19:47.674Z] 
+[2026-03-16T02:19:47.675Z] > construtora-imoveis-v2@1.0.0 dev /home/ubuntu/construtora-imoveis-v2
+[2026-03-16T02:19:47.675Z] > vite --host
+[2026-03-16T02:19:47.675Z] 
+[2026-03-16T02:19:47.939Z] 
+[2026-03-16T02:19:47.940Z] VITE v7.1.9  ready in 235 ms
+[2026-03-16T02:19:47.940Z] 
+[2026-03-16T02:19:47.940Z] ➜  Local:   http://localhost:3000/
+[2026-03-16T02:19:47.941Z] ➜  Network: http://169.254.0.21:3000/
+[2026-03-16T02:19:49.385Z] [baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+[2026-03-16T02:27:35.394Z] 10:27:35 PM [vite] (client) hmr update /src/pages/Home.tsx, /src/index.css
+[2026-03-16T02:28:02.418Z] 10:28:02 PM [vite] (client) hmr update /src/index.css, /src/components/AboutSection.tsx
+[2026-03-16T02:28:38.991Z] 10:28:38 PM [vite] (client) hmr update /src/index.css, /src/components/TestimonialsSection.tsx
+[2026-03-16T02:28:44.158Z] Dev server process group stopped
+[2026-03-16T02:28:44.160Z] ELIFECYCLE  Command failed.
+[2026-03-16T02:28:44.169Z] Dev server exited with code -15
+[2026-03-16T02:28:47.173Z] Starting dev server with command: pnpm run dev
+[2026-03-16T02:28:47.663Z] 
+[2026-03-16T02:28:47.663Z] > construtora-imoveis-v2@1.0.0 dev /home/ubuntu/construtora-imoveis-v2
+[2026-03-16T02:28:47.663Z] > vite --host
+[2026-03-16T02:28:47.664Z] 
+[2026-03-16T02:28:47.924Z] 
+[2026-03-16T02:28:47.925Z] VITE v7.1.9  ready in 233 ms
+[2026-03-16T02:28:47.925Z] 
+[2026-03-16T02:28:47.925Z] ➜  Local:   http://localhost:3000/
+[2026-03-16T02:28:47.926Z] ➜  Network: http://169.254.0.21:3000/
+[2026-03-16T02:28:48.694Z] [baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`

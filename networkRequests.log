@@ -1,0 +1,76 @@
+[2026-03-16T01:42:04.444Z] {"timestamp":1773625322457,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-03-16T01:42:04.444Z] {"timestamp":1773625322472,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-03-16T01:42:06.580Z] {"timestamp":1773625324575,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-03-16T01:42:06.580Z] {"timestamp":1773625324746,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-03-16T01:42:06.580Z] {"timestamp":1773625324830,"level":"INFO","args":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"],"stack":null}
+[2026-03-16T01:42:31.692Z] {"timestamp":1773625349688,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-03-16T01:42:31.693Z] {"timestamp":1773625349697,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-03-16T01:42:31.693Z] {"timestamp":1773625349799,"level":"INFO","args":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"],"stack":null}
+[2026-03-16T01:42:37.101Z] {"timestamp":1773625353402,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-03-16T01:42:37.101Z] {"timestamp":1773625353660,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-03-16T02:02:21.120Z] {"timestamp":1773626537579,"level":"ERROR","args":["[vite]","Failed to reload /src/components/Navbar.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above)"],"stack":"Error\n    at console.<computed> [as error] (https://3000-ipf58x0ahv6d1xvxy53nn-6ef73ef2.us1.manus.computer/__manus__/debug-collector.js:391:37)\n    at Object.error (https://3000-ipf58x0ahv6d1xvxy53nn-6ef73ef2.us1.manus.computer/@vite/client:809:26)\n    at HMRClient.warnFailedUpdate (https://3000-ipf58x0ahv6d1xvxy53nn-6ef73ef2.us1.manus.computer/@vite/client:181:15)\n    at HMRClient.fetchUpdate (https://3000-ipf58x0ahv6d1xvxy53nn-6ef73ef2.us1.manus.computer/@vite/client:212:10)\n    at async Promise.all (index 1)\n    at async HMRClient.queueUpdate (https://3000-ipf58x0ahv6d1xvxy53nn-6ef73ef2.us1.manus.computer/@vite/client:196:5)\n    at async Promise.all (index 0)\n    at async handleMessage (https://3000-ipf58x0ahv6d1xvxy53nn-6ef73ef2.us1.manus.computer/@vite/client:838:4)"}
+[2026-03-16T02:02:21.120Z] {"timestamp":1773626538012,"level":"DEBUG","args":["[vite]","hot updated: /src/index.css"],"stack":null}
+[2026-03-16T02:02:21.120Z] {"timestamp":1773626538013,"level":"DEBUG","args":["[vite]","hot updated: /src/components/Navbar.tsx"],"stack":null}
+[2026-03-16T02:02:28.697Z] {"timestamp":1773626544958,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-03-16T02:02:28.697Z] {"timestamp":1773626545214,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-03-16T02:02:33.429Z] {"timestamp":1773626549718,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-03-16T02:02:33.429Z] {"timestamp":1773626549983,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-03-16T02:02:38.898Z] {"timestamp":1773626555193,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-03-16T02:02:38.898Z] {"timestamp":1773626555453,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-03-16T02:02:43.459Z] {"timestamp":1773626559754,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-03-16T02:02:43.459Z] {"timestamp":1773626560021,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-03-16T02:02:55.287Z] {"timestamp":1773626571561,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-03-16T02:02:55.287Z] {"timestamp":1773626571821,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-03-16T02:03:19.275Z] {"timestamp":1773626596967,"level":"DEBUG","args":["[vite]","hot updated: /src/index.css"],"stack":null}
+[2026-03-16T02:03:19.275Z] {"timestamp":1773626596969,"level":"DEBUG","args":["[vite]","hot updated: /src/components/PropertiesSection.tsx"],"stack":null}
+[2026-03-16T02:03:21.904Z] {"timestamp":1773626598189,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-03-16T02:03:21.904Z] {"timestamp":1773626598450,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-03-16T02:03:31.206Z] {"timestamp":1773626609200,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-03-16T02:03:31.206Z] {"timestamp":1773626609213,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-03-16T02:03:31.206Z] {"timestamp":1773626609309,"level":"INFO","args":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"],"stack":null}
+[2026-03-16T02:03:31.400Z] {"timestamp":1773626607687,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-03-16T02:03:31.400Z] {"timestamp":1773626607958,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-03-16T02:13:06.089Z] {"timestamp":1773627184326,"level":"ERROR","args":["[vite]","Failed to reload /src/components/Footer.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above)"],"stack":"Error\n    at console.<computed> [as error] (https://3000-ipf58x0ahv6d1xvxy53nn-6ef73ef2.us1.manus.computer/__manus__/debug-collector.js:391:37)\n    at Object.error (https://3000-ipf58x0ahv6d1xvxy53nn-6ef73ef2.us1.manus.computer/@vite/client:809:26)\n    at HMRClient.warnFailedUpdate (https://3000-ipf58x0ahv6d1xvxy53nn-6ef73ef2.us1.manus.computer/@vite/client:181:15)\n    at HMRClient.fetchUpdate (https://3000-ipf58x0ahv6d1xvxy53nn-6ef73ef2.us1.manus.computer/@vite/client:212:10)\n    at async Promise.all (index 1)\n    at async HMRClient.queueUpdate (https://3000-ipf58x0ahv6d1xvxy53nn-6ef73ef2.us1.manus.computer/@vite/client:196:5)\n    at async Promise.all (index 0)\n    at async handleMessage (https://3000-ipf58x0ahv6d1xvxy53nn-6ef73ef2.us1.manus.computer/@vite/client:838:4)"}
+[2026-03-16T02:13:08.089Z] {"timestamp":1773627184617,"level":"DEBUG","args":["[vite]","hot updated: /src/index.css"],"stack":null}
+[2026-03-16T02:13:08.089Z] {"timestamp":1773627184618,"level":"DEBUG","args":["[vite]","hot updated: /src/components/Footer.tsx"],"stack":null}
+[2026-03-16T02:13:20.085Z] {"timestamp":1773627198268,"level":"DEBUG","args":["[vite]","hot updated: /src/index.css"],"stack":null}
+[2026-03-16T02:13:20.085Z] {"timestamp":1773627198270,"level":"DEBUG","args":["[vite]","hot updated: /src/components/Footer.tsx"],"stack":null}
+[2026-03-16T02:13:45.095Z] {"timestamp":1773627208098,"level":"ERROR","args":["[vite]","Failed to reload /src/components/HeroSection.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above)"],"stack":"Error\n    at console.<computed> [as error] (https://3000-ipf58x0ahv6d1xvxy53nn-6ef73ef2.us1.manus.computer/__manus__/debug-collector.js:391:37)\n    at Object.error (https://3000-ipf58x0ahv6d1xvxy53nn-6ef73ef2.us1.manus.computer/@vite/client:809:26)\n    at HMRClient.warnFailedUpdate (https://3000-ipf58x0ahv6d1xvxy53nn-6ef73ef2.us1.manus.computer/@vite/client:181:15)\n    at HMRClient.fetchUpdate (https://3000-ipf58x0ahv6d1xvxy53nn-6ef73ef2.us1.manus.computer/@vite/client:212:10)\n    at async Promise.all (index 1)\n    at async HMRClient.queueUpdate (https://3000-ipf58x0ahv6d1xvxy53nn-6ef73ef2.us1.manus.computer/@vite/client:196:5)\n    at async Promise.all (index 0)\n    at async handleMessage (https://3000-ipf58x0ahv6d1xvxy53nn-6ef73ef2.us1.manus.computer/@vite/client:838:4)"}
+[2026-03-16T02:13:45.095Z] {"timestamp":1773627208103,"level":"DEBUG","args":["[vite]","hot updated: /src/index.css"],"stack":null}
+[2026-03-16T02:13:45.095Z] {"timestamp":1773627208104,"level":"DEBUG","args":["[vite]","hot updated: /src/components/HeroSection.tsx"],"stack":null}
+[2026-03-16T02:13:59.965Z] {"timestamp":1773627237961,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-03-16T02:13:59.965Z] {"timestamp":1773627238026,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-03-16T02:13:59.965Z] {"timestamp":1773627238469,"level":"INFO","args":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"],"stack":null}
+[2026-03-16T02:14:38.363Z] {"timestamp":1773627276359,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-03-16T02:14:38.363Z] {"timestamp":1773627276363,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-03-16T02:14:38.363Z] {"timestamp":1773627276848,"level":"INFO","args":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"],"stack":null}
+[2026-03-16T02:14:42.275Z] {"timestamp":1773627277554,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-03-16T02:14:42.275Z] {"timestamp":1773627277817,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-03-16T02:14:55.122Z] {"timestamp":1773627293118,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-03-16T02:14:55.122Z] {"timestamp":1773627293130,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-03-16T02:14:55.122Z] {"timestamp":1773627293216,"level":"INFO","args":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"],"stack":null}
+[2026-03-16T02:19:51.468Z] {"timestamp":1773627589464,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-03-16T02:19:51.468Z] {"timestamp":1773627589468,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-03-16T02:19:51.468Z] {"timestamp":1773627589962,"level":"INFO","args":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"],"stack":null}
+[2026-03-16T02:20:12.930Z] {"timestamp":1773627610926,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-03-16T02:20:12.930Z] {"timestamp":1773627610934,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-03-16T02:20:12.930Z] {"timestamp":1773627611012,"level":"INFO","args":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"],"stack":null}
+[2026-03-16T02:20:18.368Z] {"timestamp":1773627614653,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-03-16T02:20:18.368Z] {"timestamp":1773627614915,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-03-16T02:27:38.956Z] {"timestamp":1773628055233,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-03-16T02:27:38.956Z] {"timestamp":1773628055498,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-03-16T02:28:06.177Z] {"timestamp":1773628082447,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-03-16T02:28:06.177Z] {"timestamp":1773628082714,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-03-16T02:28:40.168Z] {"timestamp":1773628118231,"level":"DEBUG","args":["[vite]","hot updated: /src/index.css"],"stack":null}
+[2026-03-16T02:28:40.168Z] {"timestamp":1773628118233,"level":"DEBUG","args":["[vite]","hot updated: /src/components/TestimonialsSection.tsx"],"stack":null}
+[2026-03-16T02:28:51.352Z] {"timestamp":1773628129347,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-03-16T02:28:51.352Z] {"timestamp":1773628129365,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-03-16T02:28:51.352Z] {"timestamp":1773628129445,"level":"INFO","args":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"],"stack":null}
+[2026-03-16T02:28:51.791Z] {"timestamp":1773628128070,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-03-16T02:28:51.791Z] {"timestamp":1773628128349,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-03-16T02:29:36.704Z] {"timestamp":1773628174700,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-03-16T02:29:36.704Z] {"timestamp":1773628174707,"level":"DEBUG","args":["[vite] connected."],"stack":null}
+[2026-03-16T02:29:36.704Z] {"timestamp":1773628174780,"level":"INFO","args":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"],"stack":null}
+[2026-03-16T03:26:06.605Z] {"timestamp":1773631564307,"level":"LOG","args":["[vite] server connection lost. Polling for restart..."],"stack":null}
+[2026-03-16T03:26:10.107Z] {"timestamp":1773631566339,"level":"DEBUG","args":["[Manus] Debug collector initialized (no rrweb, UI events only)"],"stack":null}
+[2026-03-16T03:26:10.107Z] {"timestamp":1773631566589,"level":"DEBUG","args":["[vite] connected."],"stack":null}
